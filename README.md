@@ -38,7 +38,7 @@ Ultrasonik sensör, ses dalgaları aracılığıyla nesneye olan mesafeyi ölçe
 
 ## Devre Şeması
 
-![Devre Şeması](devre_semasi.png)
+![Devre Şeması](devre_seması.png)
 
 ## Kullanılan Teknolojiler
 
